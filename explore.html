@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore Music - Voice of Zion</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      text-align: center;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #2b3640;
+      padding: 20px;
+    }
+
+    header img {
+      height: 60px;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    h1 {
+      margin: 20px 0;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .song-card {
+      background: #fff;
+      border-radius: 10px;
+      width: 280px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .song-card h3 {
+      margin: 10px 0 5px 0;
+    }
+
+    audio {
+      width: 100%;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #2b3640;
+      color: #ddd;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images.png" alt="Voice of Zion Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore Music</a>
+      <a href="books.html">Books</a>
+      <a href="upload_song.php">Upload</a>
+      <a href="login.php">Login</a>
+    </nav>
+  </header>
+
+  <h1>🎧 Explore Gospel Music</h1>
+  <p>Listen to the latest gospel songs shared by worshipers</p>
+
+  <div class="grid">
+    <div class="song-card">
+      <h3>Great is Your Mercy</h3>
+      <p>By Donnie McClurkin</p>
+      <audio controls>
+        <source src="songs/song1.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+
+    <div class="song-card">
+      <h3>Way Maker</h3>
+      <p>By Sinach</p>
+      <audio controls>
+        <source src="songs/song2.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+
+    <div class="song-card">
+      <h3>Oceans</h3>
+      <p>By Hillsong UNITED</p>
+      <audio controls>
+        <source src="songs/song3.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Voice of Zion. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

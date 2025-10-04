@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Voice of Zion - Home</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #2b3640;
+      padding: 20px 0;
+    }
+
+    header img {
+      height: 70px; /* Adjust logo size */
+      display: block;
+      margin: 0 auto 15px auto; /* Center horizontally + add bottom space */
+    }
+
+    nav {
+      text-align: center;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1rem;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.6)), 
+                  url("images/hero-bg.jpg") center/cover no-repeat;
+      color:#fff;
+      padding:100px 20px;
+    }
+    .hero h1 { font-size:2.8rem; margin-bottom:15px; }
+    .hero p { font-size:1.3rem; margin-bottom:25px; }
+    .btn { 
+      display:inline-block; 
+      padding:12px 20px; 
+      margin:8px; 
+      background:#3498db; 
+      color:#fff; 
+      border-radius:8px; 
+      text-decoration:none; 
+      font-weight:bold; 
+    }
+    .btn:hover { background:#2980b9; }
+
+    section { padding:50px 20px; }
+    .section-title { font-size:2rem; margin-bottom:30px; }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+    .card {
+      background:#fff;
+      padding:20px;
+      border-radius:10px;
+      width:280px;
+      box-shadow:0 4px 8px rgba(0,0,0,0.1);
+      text-align:center;
+    }
+
+    footer {
+      background:#2b3640;
+      color:#ddd;
+      text-align:center;
+      padding:20px;
+      margin-top:40px;
+    }
+
+    @media (max-width:768px) {
+      nav a {
+        display: block;
+        margin: 10px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- 🔹 Centered logo -->
+    <img src="images.png" alt="Voice of Zion Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore Music</a>
+      <a href="books.html">Books</a>
+      <a href="upload_song.php">Upload</a>
+      <a href="login.php">Login</a>
+      <a href="register.php">Register</a>
+    </nav>
+  </header>
+
+  <div class="hero">
+    <h1>Welcome to Voice of Zion</h1>
+    <p>Your Gospel hub for songs & books that inspire faith</p>
+    <a href="explore.html" class="btn">🎧 Explore Music</a>
+    <a href="books.html" class="btn">📚 Browse Books</a>
+  </div>
+
+  <!-- Why Join -->
+<section>
+  <h2 class="section-title">Why Join Voice of Zion?</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>🎶 Share Gospel Songs</h3>
+      <p>Upload and share your gospel music with the community.</p>
+    </div>
+    <div class="card">
+      <h3>📖 Free Books</h3>
+      <p>Find gospel books and devotionals uploaded by believers.</p>
+    </div>
+    <div class="card">
+      <h3>👥 Community</h3>
+      <p>Be part of a growing Christian community of music lovers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Songs -->
+<section>
+  <h2 class="section-title">🎧 Featured Songs</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Song Title 1</h3>
+      <p>By Artist 1</p>
+      <a href="#" class="btn">▶ Listen</a>
+    </div>
+    <div class="card">
+      <h3>Song Title 2</h3>
+      <p>By Artist 2</p>
+      <a href="#" class="btn">▶ Listen</a>
+    </div>
+    <div class="card">
+      <h3>Song Title 3</h3>
+      <p>By Artist 3</p>
+      <a href="#" class="btn">▶ Listen</a>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Books -->
+<section>
+  <h2 class="section-title">📚 Featured Books</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Book Title 1</h3>
+      <p>By Author 1</p>
+      <a href="#" class="btn">📥 Download</a>
+    </div>
+    <div class="card">
+      <h3>Book Title 2</h3>
+      <p>By Author 2</p>
+      <a href="#" class="btn">📥 Download</a>
+    </div>
+    <div class="card">
+      <h3>Book Title 3</h3>
+      <p>By Author 3</p>
+      <a href="#" class="btn">📥 Download</a>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section style="background:#eef3f8;">
+  <h2 class="section-title">About Voice of Zion</h2>
+  <p style="max-width:700px;margin:0 auto;">
+    Voice of Zion is a gospel platform created to spread the word of God 
+    through music and books. Our mission is to inspire faith, uplift souls, 
+    and connect believers across the world through worship and knowledge.
+  </p>
+</section>
+
+<!-- Call to Action -->
+<section>
+  <h2 class="section-title">Get Started</h2>
+  <p>
+    <a href="register.php" class="btn">✍️ Register</a>
+    <a href="login.php" class="btn">🔑 Login</a>
+  </p>
+</section>
+
+
+  <footer>
+    <p>&copy; 2025 Voice of Zion. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>

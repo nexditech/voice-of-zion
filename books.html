@@ -1,0 +1,123 @@
+<?php include("navbar.php"); ?>
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Books - Voice of Zion</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      text-align: center;
+      background: #f9f9f9;
+      color: #333;
+    }
+
+    header {
+      background: #2b3640;
+      padding: 20px;
+    }
+
+    header img {
+      height: 60px;
+      display: block;
+      margin: 0 auto 10px auto;
+    }
+
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover { text-decoration: underline; }
+
+    h1 {
+      margin: 20px 0;
+    }
+
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .book-card {
+      background: #fff;
+      border-radius: 10px;
+      width: 280px;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .book-card h3 {
+      margin: 10px 0 5px 0;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 15px;
+      background: #3498db;
+      color: #fff;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .btn:hover { background: #2980b9; }
+
+    footer {
+      background: #2b3640;
+      color: #ddd;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="images.png" alt="Voice of Zion Logo">
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="explore.html">Explore Music</a>
+      <a href="books.html">Books</a>
+      <a href="upload_song.php">Upload</a>
+      <a href="login.php">Login</a>
+    </nav>
+  </header>
+
+  <h1>📚 Explore Gospel Books</h1>
+  <p>Read and download free gospel books and devotionals</p>
+
+  <div class="grid">
+    <div class="book-card">
+      <h3>Power of Praise</h3>
+      <p>By John C. Maxwell</p>
+      <a href="books/book1.pdf" class="btn" download>📥 Download</a>
+    </div>
+
+    <div class="book-card">
+      <h3>Purpose Driven Life</h3>
+      <p>By Rick Warren</p>
+      <a href="books/book2.pdf" class="btn" download>📥 Download</a>
+    </div>
+
+    <div class="book-card">
+      <h3>Good Morning Holy Spirit</h3>
+      <p>By Benny Hinn</p>
+      <a href="books/book3.pdf" class="btn" download>📥 Download</a>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Voice of Zion. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
